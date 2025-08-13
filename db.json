@@ -1,0 +1,26 @@
+[
+{
+    "id": 1,
+    "title": "Used iPhone 12 Pro Max (Graphite)",
+    "description": "256 GB, good condition with minor scratches. Includes original box and accessories.",
+    "price": 620,
+    "sold": false,
+    "images": [
+    "https://images.pexels.com/photos/12794487/pexels-photo-12794487.jpeg",
+    "https://images.pexels.com/photos/12794494/pexels-photo-12794494.jpeg",
+    "https://images.pexels.com/photos/9434648/pexels-photo-9434648.jpeg"
+    ]
+},
+{
+    "id": 2,
+    "title": "Vintage Leather Jacket",
+    "description": "Black genuine leather jacket, size L, worn look but well-maintained.",
+    "price": 75,
+    "sold": false,
+    "images": [
+    "https://images.pexels.com/photos/587888/pexels-photo-587888.jpeg",
+    "https://images.pexels.com/photos/428340/pexels-photo-428340.jpeg",
+    "https://images.pexels.com/photos/4046306/pexels-photo-4046306.jpeg"
+    ]
+}
+]
